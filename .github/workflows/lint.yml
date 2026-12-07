@@ -9,5 +9,5 @@ jobs:
       client-id: ${{ secrets.APP_CLIENT_ID }}
       private-key: ${{ secrets.APP_PRIVATE_KEY }}
     with:
-      skip-linter-language: true
+      skip-linter-python: true
       skip-linter-requirements: true
